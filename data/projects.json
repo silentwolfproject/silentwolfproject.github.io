@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T14:08:56Z",
+  "updated_at": "2026-12-13T12:26:59Z",
   "repos": [
     {
       "name": "swpl-core",
       "description": "swpl-core | source code of the swpl programming language",
       "url": "https://github.com/silentwolfproject/swpl-core",
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
-      "updated": "2026-12-12T12:53:49Z",
+      "updated": "2026-12-13T11:56:02Z",
       "topics": []
     },
     {
